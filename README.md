@@ -1,4 +1,4 @@
-## Environment Variables
+## Ortam Değişkenleri
 
 | Variable Name              | Default Value         | Description                                      |
 |----------------------------|----------------------|--------------------------------------------------|
